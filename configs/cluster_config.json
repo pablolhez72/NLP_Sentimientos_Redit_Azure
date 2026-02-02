@@ -1,0 +1,13 @@
+{
+  "data_security_mode": "LEGACY_SINGLE_USER_STANDARD",
+  "single_user_name": "pjl25seguro@gmail.com",
+  "cluster_name": "pjl25seguro@gmail.com's Cluster 2026-01-13 09:07:46",
+  "kind": "CLASSIC_PREVIEW",
+  "runtime_engine": "STANDARD",
+  "spark_version": "16.4.x-scala2.12",
+  "node_type_id": "Standard_D4s_v3",
+  "autotermination_minutes": 15,
+  "use_ml_runtime": true,
+  "is_single_node": true,
+  "cluster_id": "0113-121233-69boj4bm"
+}
